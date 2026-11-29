@@ -4,9 +4,9 @@ BSE3125: Optics and Lighting
 
 Group 4
 
-Anonymous Anonymous Anonymous Anonymous Anonymous Anonymous
+  
 
-Anonymous Anonymous Anonymous Anonymous
+ 
 
 ## 1. Introduction and design basis
 
