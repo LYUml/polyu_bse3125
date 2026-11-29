@@ -5,15 +5,15 @@
   "arguments": [
     "desktop-calculate",
     "--expected-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-surface-clone-probe-v1.evo"
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-surface-clone-probe-v1.evo"
   ],
   "exit_code": 0,
-  "stdout": "{\n  \"operation\": \"calculate\",\n  \"status\": \"results_available\",\n  \"path\": \"C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-surface-clone-probe-v1.evo\",\n  \"results\": [\n    {\n      \"id\": \"ResultsMonitorSurfaceResultAverage\",\n      \"text\": \"479 lx\"\n    },\n    {\n      \"id\": \"ResultsMonitorSurfaceUniformityAverage\",\n      \"text\": \"0.81\"\n    },\n    {\n      \"id\": \"ResultsMonitorSurfaceResultAverage\",\n      \"text\": \"516 lx\"\n    },\n    {\n      \"id\": \"ResultsMonitorSurfaceUniformityAverage\",\n      \"text\": \"0.79\"\n    },\n    {\n      \"id\": \"ResultsMonitorSurfaceResultAverage\",\n      \"text\": \"501 lx\"\n    },\n    {\n      \"id\": \"ResultsMonitorSurfaceUniformityAverage\",\n      \"text\": \"0.005\"\n    }\n  ],\n  \"native_project_saved\": false,\n  \"results_scoped\": false,\n  \"results_scope_warning\": \"Monitor values have no verified room/surface identity. Use a scoped native report for assessment.\",\n  \"evidence\": \"Calculation invoked from enabled state; results controls available afterward\",\n  \"uses_codex_computer_use\": false\n}\n",
+  "stdout": "{\n  \"operation\": \"calculate\",\n  \"status\": \"results_available\",\n  \"path\": \"C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-surface-clone-probe-v1.evo\",\n  \"results\": [\n    {\n      \"id\": \"ResultsMonitorSurfaceResultAverage\",\n      \"text\": \"479 lx\"\n    },\n    {\n      \"id\": \"ResultsMonitorSurfaceUniformityAverage\",\n      \"text\": \"0.81\"\n    },\n    {\n      \"id\": \"ResultsMonitorSurfaceResultAverage\",\n      \"text\": \"516 lx\"\n    },\n    {\n      \"id\": \"ResultsMonitorSurfaceUniformityAverage\",\n      \"text\": \"0.79\"\n    },\n    {\n      \"id\": \"ResultsMonitorSurfaceResultAverage\",\n      \"text\": \"501 lx\"\n    },\n    {\n      \"id\": \"ResultsMonitorSurfaceUniformityAverage\",\n      \"text\": \"0.005\"\n    }\n  ],\n  \"native_project_saved\": false,\n  \"results_scoped\": false,\n  \"results_scope_warning\": \"Monitor values have no verified room/surface identity. Use a scoped native report for assessment.\",\n  \"evidence\": \"Calculation invoked from enabled state; results controls available afterward\",\n  \"uses_codex_computer_use\": false\n}\n",
   "stderr": "",
   "result": {
     "operation": "calculate",
     "status": "results_available",
-    "path": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-surface-clone-probe-v1.evo",
+    "path": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-surface-clone-probe-v1.evo",
     "results": [
       {
         "id": "ResultsMonitorSurfaceResultAverage",

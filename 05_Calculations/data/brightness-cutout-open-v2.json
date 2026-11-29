@@ -6,18 +6,18 @@
   "arguments": [
     "open",
     "--expected-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-brightness-tessellated-native-v5.evo",
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-brightness-tessellated-native-v5.evo",
     "--path",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-brightness-exposed-probe-v4.evo"
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-brightness-exposed-probe-v4.evo"
   ],
   "exit_code": 0,
-  "stdout": "{\"operation\": \"open\", \"status\": \"opened\", \"path\": \"C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-brightness-exposed-probe-v4.evo\", \"title\": \"C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-brightness-exposed-probe-v4.evo - DIALux evo 14.1  (64-bit)\", \"uses_codex_computer_use\": false}\n",
+  "stdout": "{\"operation\": \"open\", \"status\": \"opened\", \"path\": \"C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-brightness-exposed-probe-v4.evo\", \"title\": \"C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-brightness-exposed-probe-v4.evo - DIALux evo 14.1  (64-bit)\", \"uses_codex_computer_use\": false}\n",
   "stderr": "",
   "result": {
     "operation": "open",
     "status": "opened",
-    "path": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-brightness-exposed-probe-v4.evo",
-    "title": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-brightness-exposed-probe-v4.evo - DIALux evo 14.1  (64-bit)",
+    "path": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-brightness-exposed-probe-v4.evo",
+    "title": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-brightness-exposed-probe-v4.evo - DIALux evo 14.1  (64-bit)",
     "uses_codex_computer_use": false
   }
 }

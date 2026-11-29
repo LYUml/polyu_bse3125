@@ -6,17 +6,17 @@
   "arguments": [
     "save-as",
     "--expected-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-powerbalance-grid-native-v4.evo",
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-powerbalance-grid-native-v4.evo",
     "--path",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/sessions/brightness-session-v1.evo"
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/sessions/brightness-session-v1.evo"
   ],
   "exit_code": 0,
-  "stdout": "{\"operation\": \"save_as\", \"status\": \"saved\", \"path\": \"C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\sessions\\\\brightness-session-v1.evo\", \"bytes\": 192961981, \"sha256\": \"4ba31cb9803c8ad8d09382236ff917163f605615d884885307b5bcd48ddf3f95\", \"uses_codex_computer_use\": false}\n",
+  "stdout": "{\"operation\": \"save_as\", \"status\": \"saved\", \"path\": \"C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\sessions\\\\brightness-session-v1.evo\", \"bytes\": 192961981, \"sha256\": \"4ba31cb9803c8ad8d09382236ff917163f605615d884885307b5bcd48ddf3f95\", \"uses_codex_computer_use\": false}\n",
   "stderr": "",
   "result": {
     "operation": "save_as",
     "status": "saved",
-    "path": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\sessions\\brightness-session-v1.evo",
+    "path": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\sessions\\brightness-session-v1.evo",
     "bytes": 192961981,
     "sha256": "4ba31cb9803c8ad8d09382236ff917163f605615d884885307b5bcd48ddf3f95",
     "uses_codex_computer_use": false

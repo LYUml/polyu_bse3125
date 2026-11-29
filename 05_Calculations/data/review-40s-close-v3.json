@@ -6,14 +6,14 @@
   "arguments": [
     "close-project",
     "--expected-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-review-40s-native-v3.evo"
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-review-40s-native-v3.evo"
   ],
   "exit_code": 0,
-  "stdout": "{\"operation\": \"close_project\", \"closed_project\": \"C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-review-40s-native-v3.evo\", \"title\": \"DIALux evo 14.1  (64-bit)\", \"uses_codex_computer_use\": false}\n",
+  "stdout": "{\"operation\": \"close_project\", \"closed_project\": \"C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-review-40s-native-v3.evo\", \"title\": \"DIALux evo 14.1  (64-bit)\", \"uses_codex_computer_use\": false}\n",
   "stderr": "",
   "result": {
     "operation": "close_project",
-    "closed_project": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-review-40s-native-v3.evo",
+    "closed_project": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-review-40s-native-v3.evo",
     "title": "DIALux evo 14.1  (64-bit)",
     "uses_codex_computer_use": false
   }

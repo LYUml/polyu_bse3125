@@ -6,9 +6,9 @@
   "arguments": [
     "export-pdf",
     "--expected-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-output90-core-v1.evo",
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-output90-core-v1.evo",
     "--path",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-output90-core-reopened-v1.pdf"
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-output90-core-reopened-v1.pdf"
   ],
   "exit_code": 2,
   "stdout": "{\"error\": \"ValueError: A dialog appeared after activation; operation was not invoked: [{\\\"title\\\": \\\"CiceroUIWndFrame\\\", \\\"automation_id\\\": \\\"\\\", \\\"class\\\": \\\"CiceroUIWndFrame\\\", \\\"children\\\": [{\\\"type\\\": \\\"Pane\\\", \\\"text\\\": \\\"\\\"}]}]\"}\n",

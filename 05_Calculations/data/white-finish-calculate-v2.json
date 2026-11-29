@@ -6,15 +6,15 @@
   "arguments": [
     "calculate",
     "--expected-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-white-finish-v1.evo"
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-white-finish-v1.evo"
   ],
   "exit_code": 0,
-  "stdout": "{\"operation\": \"calculate\", \"status\": \"results_available\", \"path\": \"C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-white-finish-v1.evo\", \"results\": [{\"id\": \"ResultsMonitorSurfaceResultAverage\", \"text\": \"479 lx\"}, {\"id\": \"ResultsMonitorSurfaceUniformityAverage\", \"text\": \"0.81\"}, {\"id\": \"ResultsMonitorSurfaceResultAverage\", \"text\": \"516 lx\"}, {\"id\": \"ResultsMonitorSurfaceUniformityAverage\", \"text\": \"0.79\"}, {\"id\": \"ResultsMonitorSurfaceResultAverage\", \"text\": \"501 lx\"}, {\"id\": \"ResultsMonitorSurfaceUniformityAverage\", \"text\": \"0.005\"}], \"native_project_saved\": false, \"results_scoped\": false, \"results_scope_warning\": \"Monitor values have no verified room/surface identity. Use a scoped native report for assessment.\", \"evidence\": \"Calculation invoked from enabled state; results controls available afterward\", \"uses_codex_computer_use\": false}\n",
+  "stdout": "{\"operation\": \"calculate\", \"status\": \"results_available\", \"path\": \"C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-white-finish-v1.evo\", \"results\": [{\"id\": \"ResultsMonitorSurfaceResultAverage\", \"text\": \"479 lx\"}, {\"id\": \"ResultsMonitorSurfaceUniformityAverage\", \"text\": \"0.81\"}, {\"id\": \"ResultsMonitorSurfaceResultAverage\", \"text\": \"516 lx\"}, {\"id\": \"ResultsMonitorSurfaceUniformityAverage\", \"text\": \"0.79\"}, {\"id\": \"ResultsMonitorSurfaceResultAverage\", \"text\": \"501 lx\"}, {\"id\": \"ResultsMonitorSurfaceUniformityAverage\", \"text\": \"0.005\"}], \"native_project_saved\": false, \"results_scoped\": false, \"results_scope_warning\": \"Monitor values have no verified room/surface identity. Use a scoped native report for assessment.\", \"evidence\": \"Calculation invoked from enabled state; results controls available afterward\", \"uses_codex_computer_use\": false}\n",
   "stderr": "",
   "result": {
     "operation": "calculate",
     "status": "results_available",
-    "path": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-white-finish-v1.evo",
+    "path": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-white-finish-v1.evo",
     "results": [
       {
         "id": "ResultsMonitorSurfaceResultAverage",

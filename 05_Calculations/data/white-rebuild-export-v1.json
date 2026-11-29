@@ -6,18 +6,18 @@
   "arguments": [
     "export-pdf",
     "--expected-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-white-finish-rebuild-probe-v2.evo",
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-white-finish-rebuild-probe-v2.evo",
     "--path",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-white-finish-rebuild-probe-v2.pdf"
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-white-finish-rebuild-probe-v2.pdf"
   ],
   "exit_code": 0,
-  "stdout": "{\"operation\": \"export_pdf\", \"status\": \"exported\", \"path\": \"C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-white-finish-rebuild-probe-v2.pdf\", \"project\": \"C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-white-finish-rebuild-probe-v2.evo\", \"bytes\": 3118009, \"pages\": 44, \"sha256\": \"e1f428aba2b38e8d155979b4b32b0cfa3597c46380efc9b924a3a29b71b84215\", \"uses_codex_computer_use\": false, \"fresh_calculation_verified\": false, \"evidence\": \"Native PDF export of all currently selected documentation pages; new file stabilized and parsed. Stored results are not proof of a fresh calculation.\"}\n",
+  "stdout": "{\"operation\": \"export_pdf\", \"status\": \"exported\", \"path\": \"C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-white-finish-rebuild-probe-v2.pdf\", \"project\": \"C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-white-finish-rebuild-probe-v2.evo\", \"bytes\": 3118009, \"pages\": 44, \"sha256\": \"e1f428aba2b38e8d155979b4b32b0cfa3597c46380efc9b924a3a29b71b84215\", \"uses_codex_computer_use\": false, \"fresh_calculation_verified\": false, \"evidence\": \"Native PDF export of all currently selected documentation pages; new file stabilized and parsed. Stored results are not proof of a fresh calculation.\"}\n",
   "stderr": "",
   "result": {
     "operation": "export_pdf",
     "status": "exported",
-    "path": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-white-finish-rebuild-probe-v2.pdf",
-    "project": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-white-finish-rebuild-probe-v2.evo",
+    "path": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-white-finish-rebuild-probe-v2.pdf",
+    "project": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-white-finish-rebuild-probe-v2.evo",
     "bytes": 3118009,
     "pages": 44,
     "sha256": "e1f428aba2b38e8d155979b4b32b0cfa3597c46380efc9b924a3a29b71b84215",

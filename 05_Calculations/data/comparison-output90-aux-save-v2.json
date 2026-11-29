@@ -6,15 +6,15 @@
   "arguments": [
     "desktop-save",
     "--expected-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-output90-aux-v2.evo"
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-output90-aux-v2.evo"
   ],
   "exit_code": 0,
-  "stdout": "{\n  \"operation\": \"save\",\n  \"status\": \"saved\",\n  \"path\": \"C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-comparison-output90-aux-v2.evo\",\n  \"bytes\": 15191799,\n  \"sha256\": \"d4176d17d53825e8dbb3c5a60b82ba433b8e8ff8b7996ad9d8fcbe08493141b9\",\n  \"evidence\": \"Expected project matched; native file updated and stabilized after UIA Invoke\",\n  \"uses_codex_computer_use\": false\n}\n",
+  "stdout": "{\n  \"operation\": \"save\",\n  \"status\": \"saved\",\n  \"path\": \"C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-comparison-output90-aux-v2.evo\",\n  \"bytes\": 15191799,\n  \"sha256\": \"d4176d17d53825e8dbb3c5a60b82ba433b8e8ff8b7996ad9d8fcbe08493141b9\",\n  \"evidence\": \"Expected project matched; native file updated and stabilized after UIA Invoke\",\n  \"uses_codex_computer_use\": false\n}\n",
   "stderr": "",
   "result": {
     "operation": "save",
     "status": "saved",
-    "path": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-comparison-output90-aux-v2.evo",
+    "path": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-comparison-output90-aux-v2.evo",
     "bytes": 15191799,
     "sha256": "d4176d17d53825e8dbb3c5a60b82ba433b8e8ff8b7996ad9d8fcbe08493141b9",
     "evidence": "Expected project matched; native file updated and stabilized after UIA Invoke",

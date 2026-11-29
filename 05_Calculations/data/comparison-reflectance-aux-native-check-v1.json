@@ -1,8 +1,8 @@
 {
   "status": "Saved native input/result-stream checks passed; PDF reopen row comparison separate",
-  "source": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-review-brightness-native-v4.evo",
+  "source": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-review-brightness-native-v4.evo",
   "source_sha256": "102608c64a64a4d9838fb652a09d7a8322cc346da69aec9c563d6f6b101a2742",
-  "saved_native": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-comparison-reflectance-aux-v1.evo",
+  "saved_native": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-comparison-reflectance-aux-v1.evo",
   "saved_native_sha256": "a9bbf8d4f92ceabd28f97f9f6eed7e75c178248a1590c643b2dbe66f82e02d20",
   "variant": "reflectance",
   "scene_output_fraction": 1.0,

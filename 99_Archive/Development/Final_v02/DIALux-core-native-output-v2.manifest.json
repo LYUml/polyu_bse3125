@@ -1,8 +1,8 @@
 {
   "status": "selected native pages preserved at text, size, 72 and 150 dpi rendering",
-  "source": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-powerbalance-grid-probe-reopened-v4.pdf",
+  "source": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-powerbalance-grid-probe-reopened-v4.pdf",
   "source_sha256": "be1461f7f032d75e609d5968cfd4342e6da4e3fba3178b0dabf4cb06f5121c45",
-  "output": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\Final_v02\\DIALux-core-native-output-v2.pdf",
+  "output": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\Final_v02\\DIALux-core-native-output-v2.pdf",
   "output_sha256": "9f5d3b448c3d89e0a41bb07b71b3db2f7871c81954d4d167d1792e51634c0118",
   "bytes": 2758246,
   "pikepdf_version": "10.5.0",

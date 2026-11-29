@@ -1,6 +1,6 @@
 {
   "request": {
-    "expected_project": "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-task-development-v1.evo",
+    "expected_project": "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-task-development-v1.evo",
     "expected_name": "Desk-01",
     "values": {
       "Positioning_X": 2.4,
@@ -10,7 +10,7 @@
       "Size_Y": 0.8
     },
     "enable_ugr": true,
-    "evidence": "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/data/desk01-configuration-v1.json"
+    "evidence": "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/data/desk01-configuration-v1.json"
   },
   "state": "failed_inspect_before_retry",
   "steps": [

@@ -45,7 +45,7 @@ User authorized replacement and archival. Current PDF: 00_Submit/BSE3125_Lightin
 
 ## Course evidence
 
-Course directory: C:/Users/lyuml-win/iCloudDrive/Desktop/y3_s1/bse3125.
+Course directory: C:/Users/username/iCloudDrive/Desktop/y3_s1/bse3125.
 The course Layout.dwg matches the workspace DWG SHA-256. Brief content matches the supplied assignment.
 P01 recording transcript (2026-10-20), 8:56-17:24 and 20:45-21:30: office paperwork design targets average 500 lx, Uo >=0.6, UGR <=19, with local BEC LPD check; lamp colour rendering also discussed. These are course targets, not independently authenticated international-standard quotations.
 P02 transcript (2026-10-27), 11:15-24:18: distinguish whole working plane from desk task surfaces; justify critical desk selection using spatial distributions. 25:09-28:18: UGR at 1.2 m seated eye level, 0.4 m offset above 0.8 m desks, directional evaluation. Transcript is automated and may contain recognition errors; do not quote its misspellings as terminology.

@@ -6,18 +6,18 @@
   "arguments": [
     "desktop-open",
     "--path",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-output90-aux-v1.evo",
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-output90-aux-v1.evo",
     "--expected-current-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-reflectance-core-v1.evo"
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-reflectance-core-v1.evo"
   ],
   "exit_code": 0,
-  "stdout": "{\n  \"operation\": \"open\",\n  \"status\": \"opened\",\n  \"path\": \"C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-comparison-output90-aux-v1.evo\",\n  \"title\": \"C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-comparison-output90-aux-v1.evo* - DIALux evo 14.1  (64-bit)\",\n  \"uses_codex_computer_use\": false\n}\n",
+  "stdout": "{\n  \"operation\": \"open\",\n  \"status\": \"opened\",\n  \"path\": \"C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-comparison-output90-aux-v1.evo\",\n  \"title\": \"C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-comparison-output90-aux-v1.evo* - DIALux evo 14.1  (64-bit)\",\n  \"uses_codex_computer_use\": false\n}\n",
   "stderr": "",
   "result": {
     "operation": "open",
     "status": "opened",
-    "path": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-comparison-output90-aux-v1.evo",
-    "title": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-comparison-output90-aux-v1.evo* - DIALux evo 14.1  (64-bit)",
+    "path": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-comparison-output90-aux-v1.evo",
+    "title": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-comparison-output90-aux-v1.evo* - DIALux evo 14.1  (64-bit)",
     "uses_codex_computer_use": false
   }
 }

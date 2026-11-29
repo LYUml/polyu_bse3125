@@ -6,9 +6,9 @@
   "arguments": [
     "desktop-open",
     "--path",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-output90-aux-v1.evo",
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-output90-aux-v1.evo",
     "--expected-current-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-reflectance-core-v1.evo",
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-reflectance-core-v1.evo",
     "--save-current"
   ],
   "exit_code": 2,

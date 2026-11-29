@@ -6,9 +6,9 @@
   "arguments": [
     "export-pdf",
     "--expected-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-reflectance-aux-v1.evo",
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-reflectance-aux-v1.evo",
     "--path",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-reflectance-aux-fresh-v1.pdf"
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-reflectance-aux-fresh-v1.pdf"
   ],
   "exit_code": 2,
   "stdout": "{\"error\": \"ValueError: Expected one MenuSaveAs, found 0\"}\n",

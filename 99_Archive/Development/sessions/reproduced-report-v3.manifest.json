@@ -1,6 +1,6 @@
 {
   "status": "assembled review PDF; final engineering/content/visual acceptance required",
-  "output": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\sessions\\reproduced-report-v3.pdf",
+  "output": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\sessions\\reproduced-report-v3.pdf",
   "sha256": "f3dea4f470b67da1cbad7480e7ef6885ecc82bbc21605ffc5a0ebd987f9b4a07",
   "bytes": 5978770,
   "main_report_pages_including_CAD": 9,
@@ -15,7 +15,7 @@
     },
     {
       "title": "L01 - formal lighting layout",
-      "path": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\Final_v03\\cad-plot-v5\\BSE3125-L01-lighting-plan.pdf",
+      "path": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\Final_v03\\cad-plot-v5\\BSE3125-L01-lighting-plan.pdf",
       "sha256": "14716ab93e661d495752f76aa6c8d2fb07477e46c3e3efc93939bcf5d5c7bf88",
       "first_combined_page": 9,
       "page_count": 1
@@ -29,14 +29,14 @@
     },
     {
       "title": "Appendix A - task illuminance, directional glare and fixture coordinates",
-      "path": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\Final_v03\\DIALux-core-native-output-v3.pdf",
+      "path": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\Final_v03\\DIALux-core-native-output-v3.pdf",
       "sha256": "f8e78211c461afaf9b91f3e9b218a17b51c73ffdd341b7537b08dae6c08f9e8c",
       "first_combined_page": 11,
       "page_count": 143
     },
     {
       "title": "Appendix B - cylindrical, surrounding, background and exposed surfaces",
-      "path": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\Final_v03\\DIALux-brightness-native-output-v3.pdf",
+      "path": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\Final_v03\\DIALux-brightness-native-output-v3.pdf",
       "sha256": "95451a2ef83a87d73a61ac3c2b6328802d7ccd354d8871a4bd6ed1fde22e89d4",
       "first_combined_page": 154,
       "page_count": 39

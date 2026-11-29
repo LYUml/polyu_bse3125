@@ -6,15 +6,15 @@
   "arguments": [
     "desktop-close-project",
     "--expected-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-reflectance-core-v1.evo",
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-reflectance-core-v1.evo",
     "--save-current"
   ],
   "exit_code": 0,
-  "stdout": "{\n  \"operation\": \"close_project\",\n  \"closed_project\": \"C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-comparison-reflectance-core-v1.evo\",\n  \"title\": \"DIALux evo 14.1  (64-bit)\",\n  \"uses_codex_computer_use\": false\n}\n",
+  "stdout": "{\n  \"operation\": \"close_project\",\n  \"closed_project\": \"C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-comparison-reflectance-core-v1.evo\",\n  \"title\": \"DIALux evo 14.1  (64-bit)\",\n  \"uses_codex_computer_use\": false\n}\n",
   "stderr": "",
   "result": {
     "operation": "close_project",
-    "closed_project": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-comparison-reflectance-core-v1.evo",
+    "closed_project": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-comparison-reflectance-core-v1.evo",
     "title": "DIALux evo 14.1  (64-bit)",
     "uses_codex_computer_use": false
   }

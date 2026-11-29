@@ -93,15 +93,15 @@
   ],
   "visual_review_artifacts": "05_Calculations/sessions/final-review-v2",
   "core_native": {
-    "path": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-powerbalance-grid-native-v4.evo",
+    "path": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-powerbalance-grid-native-v4.evo",
     "sha256": "f0819433f90081f1802c75065ff7ea92756ec0baccfbd313d4a28f7552b3d33a"
   },
   "supplemental_native": {
-    "path": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-brightness-openings-native-v9.evo",
+    "path": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-brightness-openings-native-v9.evo",
     "sha256": "6548a5bb46c2c02f70fedb5dc0808efa433e6715fc063c017691856e3bba8293"
   },
   "editable_CAD": {
-    "path": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\Final_v01\\cad-native-v3\\layout.dwg",
+    "path": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\Final_v01\\cad-native-v3\\layout.dwg",
     "sha256": "649533a5aed39a6d4a3236a65453b61dc63be980df5d76e9e7f181de1e666dd8"
   },
   "editable_report": [
@@ -109,7 +109,7 @@
     "05_Calculations/scripts/build_main_report.py",
     "05_Calculations/scripts/assemble_submission.py"
   ],
-  "shared_fixture_dataset": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\data\\snapped-layout-proposal-v2.json",
-  "final_pdf": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\00_Submit\\BSE3125_Lighting_Design_Report.pdf",
+  "shared_fixture_dataset": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\data\\snapped-layout-proposal-v2.json",
+  "final_pdf": "C:\\Users\\username\\Desktop\\polyu_bse3125\\00_Submit\\BSE3125_Lighting_Design_Report.pdf",
   "final_pdf_sha256": "b5ab0097513f67dea744bb01376eae68206cacbaef84ceb1495a28838b08a384"
 }

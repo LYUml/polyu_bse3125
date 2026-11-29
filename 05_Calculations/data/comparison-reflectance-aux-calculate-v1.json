@@ -6,7 +6,7 @@
   "arguments": [
     "desktop-calculate",
     "--expected-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-reflectance-aux-v1.evo"
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-reflectance-aux-v1.evo"
   ],
   "exit_code": 2,
   "stdout": "{\"ok\": false, \"error\": \"ValueError: Calculation completion not observed within 45 seconds; outcome unverified\"}\n",

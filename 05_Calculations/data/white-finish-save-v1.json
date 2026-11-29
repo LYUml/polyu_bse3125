@@ -6,15 +6,15 @@
   "arguments": [
     "save",
     "--expected-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-white-finish-v1.evo"
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-white-finish-v1.evo"
   ],
   "exit_code": 0,
-  "stdout": "{\"operation\": \"save\", \"status\": \"saved\", \"path\": \"C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-white-finish-v1.evo\", \"bytes\": 6113436, \"sha256\": \"c23528fea333dbc2092dbe988327c0da86a1a52669599727ab24e351769cbb08\", \"evidence\": \"Expected project matched; native file updated and stabilized after UIA Invoke\", \"uses_codex_computer_use\": false}\n",
+  "stdout": "{\"operation\": \"save\", \"status\": \"saved\", \"path\": \"C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-white-finish-v1.evo\", \"bytes\": 6113436, \"sha256\": \"c23528fea333dbc2092dbe988327c0da86a1a52669599727ab24e351769cbb08\", \"evidence\": \"Expected project matched; native file updated and stabilized after UIA Invoke\", \"uses_codex_computer_use\": false}\n",
   "stderr": "",
   "result": {
     "operation": "save",
     "status": "saved",
-    "path": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-white-finish-v1.evo",
+    "path": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-white-finish-v1.evo",
     "bytes": 6113436,
     "sha256": "c23528fea333dbc2092dbe988327c0da86a1a52669599727ab24e351769cbb08",
     "evidence": "Expected project matched; native file updated and stabilized after UIA Invoke",

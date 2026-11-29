@@ -6,14 +6,14 @@
   "arguments": [
     "export-pdf",
     "--expected-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-brightness-openings-native-v9.evo",
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-brightness-openings-native-v9.evo",
     "--path",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-brightness-openings-probe-reopened-v9.pdf"
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-brightness-openings-probe-reopened-v9.pdf"
   ],
   "exit_code": 2,
-  "stdout": "{\"error\": \"ValueError: PDF export destination 'C:\\\\\\\\Users\\\\\\\\lyuml-win\\\\\\\\Desktop\\\\\\\\polyu_bse3125\\\\\\\\05_Calculations\\\\\\\\models\\\\\\\\office-brightness-openings-probe-reopened-v9.pdf' was not verified; inspect pending dialogs before retry: []\"}\n",
+  "stdout": "{\"error\": \"ValueError: PDF export destination 'C:\\\\\\\\Users\\\\\\\\username\\\\\\\\Desktop\\\\\\\\polyu_bse3125\\\\\\\\05_Calculations\\\\\\\\models\\\\\\\\office-brightness-openings-probe-reopened-v9.pdf' was not verified; inspect pending dialogs before retry: []\"}\n",
   "stderr": "",
   "result": {
-    "error": "ValueError: PDF export destination 'C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-brightness-openings-probe-reopened-v9.pdf' was not verified; inspect pending dialogs before retry: []"
+    "error": "ValueError: PDF export destination 'C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-brightness-openings-probe-reopened-v9.pdf' was not verified; inspect pending dialogs before retry: []"
   }
 }

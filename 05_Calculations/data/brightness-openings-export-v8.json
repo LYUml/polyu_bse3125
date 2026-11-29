@@ -6,9 +6,9 @@
   "arguments": [
     "export-pdf",
     "--expected-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-brightness-openings-probe-v8.evo",
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-brightness-openings-probe-v8.evo",
     "--path",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-brightness-openings-probe-v8.pdf"
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-brightness-openings-probe-v8.pdf"
   ],
   "exit_code": 2,
   "stdout": "{\"error\": \"ValueError: Expected one MenuSaveAs, found 0\"}\n",

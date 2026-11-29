@@ -1,9 +1,9 @@
 {
   "status": "Prepared only; fresh native calculation and saved/reopened verification required",
   "variant": "reflectance",
-  "source": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-review-brightness-native-v4.evo",
+  "source": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-review-brightness-native-v4.evo",
   "source_sha256": "102608c64a64a4d9838fb652a09d7a8322cc346da69aec9c563d6f6b101a2742",
-  "output": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-comparison-reflectance-aux-v1.evo",
+  "output": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-comparison-reflectance-aux-v1.evo",
   "output_sha256": "4a1553acee93af17ed6dedfb0dda030f408fd814d6b7c2fd2457acdc7e36f72a",
   "changes": [
     {

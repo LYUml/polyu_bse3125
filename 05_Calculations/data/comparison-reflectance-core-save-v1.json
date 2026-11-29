@@ -6,15 +6,15 @@
   "arguments": [
     "desktop-save",
     "--expected-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-reflectance-core-v1.evo"
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-comparison-reflectance-core-v1.evo"
   ],
   "exit_code": 0,
-  "stdout": "{\n  \"operation\": \"save\",\n  \"status\": \"saved\",\n  \"path\": \"C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-comparison-reflectance-core-v1.evo\",\n  \"bytes\": 193271762,\n  \"sha256\": \"d1fb83aaf90d1663061b0b884f3f6c19696ddb3f5fe84b7bb54d7d9a7132a137\",\n  \"evidence\": \"Expected project matched; native file updated and stabilized after UIA Invoke\",\n  \"uses_codex_computer_use\": false\n}\n",
+  "stdout": "{\n  \"operation\": \"save\",\n  \"status\": \"saved\",\n  \"path\": \"C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-comparison-reflectance-core-v1.evo\",\n  \"bytes\": 193271762,\n  \"sha256\": \"d1fb83aaf90d1663061b0b884f3f6c19696ddb3f5fe84b7bb54d7d9a7132a137\",\n  \"evidence\": \"Expected project matched; native file updated and stabilized after UIA Invoke\",\n  \"uses_codex_computer_use\": false\n}\n",
   "stderr": "",
   "result": {
     "operation": "save",
     "status": "saved",
-    "path": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-comparison-reflectance-core-v1.evo",
+    "path": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-comparison-reflectance-core-v1.evo",
     "bytes": 193271762,
     "sha256": "d1fb83aaf90d1663061b0b884f3f6c19696ddb3f5fe84b7bb54d7d9a7132a137",
     "evidence": "Expected project matched; native file updated and stabilized after UIA Invoke",

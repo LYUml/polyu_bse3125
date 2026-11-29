@@ -1,8 +1,8 @@
 {
   "status": "selected native pages preserved at text, size, 72 and 150 dpi rendering",
-  "source": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-review-brightness-probe-reopened-v4.pdf",
+  "source": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-review-brightness-probe-reopened-v4.pdf",
   "source_sha256": "457e101650c980093c2f5e36080c7e27fc8251cf85ed2872cff47a24ede2cf47",
-  "output": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\Final_v03\\DIALux-brightness-native-output-v3.pdf",
+  "output": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\Final_v03\\DIALux-brightness-native-output-v3.pdf",
   "output_sha256": "95451a2ef83a87d73a61ac3c2b6328802d7ccd354d8871a4bd6ed1fde22e89d4",
   "bytes": 2722960,
   "pikepdf_version": "10.5.0",

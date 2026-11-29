@@ -5,15 +5,15 @@
   "arguments": [
     "desktop-save",
     "--expected-project",
-    "C:/Users/lyuml-win/Desktop/polyu_bse3125/05_Calculations/models/office-task-development-v1.evo"
+    "C:/Users/username/Desktop/polyu_bse3125/05_Calculations/models/office-task-development-v1.evo"
   ],
   "exit_code": 0,
-  "stdout": "{\n  \"operation\": \"save\",\n  \"status\": \"saved\",\n  \"path\": \"C:\\\\Users\\\\lyuml-win\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-task-development-v1.evo\",\n  \"bytes\": 4890782,\n  \"sha256\": \"159212a3303c4e9da97e7b5fd192e57c87b27acdc88579b52e246c0d667ea172\",\n  \"evidence\": \"Expected project matched; native file updated and stabilized after UIA Invoke\",\n  \"uses_codex_computer_use\": false\n}\n",
+  "stdout": "{\n  \"operation\": \"save\",\n  \"status\": \"saved\",\n  \"path\": \"C:\\\\Users\\\\username\\\\Desktop\\\\polyu_bse3125\\\\05_Calculations\\\\models\\\\office-task-development-v1.evo\",\n  \"bytes\": 4890782,\n  \"sha256\": \"159212a3303c4e9da97e7b5fd192e57c87b27acdc88579b52e246c0d667ea172\",\n  \"evidence\": \"Expected project matched; native file updated and stabilized after UIA Invoke\",\n  \"uses_codex_computer_use\": false\n}\n",
   "stderr": "",
   "result": {
     "operation": "save",
     "status": "saved",
-    "path": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-task-development-v1.evo",
+    "path": "C:\\Users\\username\\Desktop\\polyu_bse3125\\05_Calculations\\models\\office-task-development-v1.evo",
     "bytes": 4890782,
     "sha256": "159212a3303c4e9da97e7b5fd192e57c87b27acdc88579b52e246c0d667ea172",
     "evidence": "Expected project matched; native file updated and stabilized after UIA Invoke",
